@@ -424,6 +424,26 @@
         "heroZoomMobile": 1,
         "heroTitle": "Rome in 4 days",
         "heroText": "The places where we marvelled, ate and searched for a long time, with maps, addresses and the insider tips I found along the way."
+      },
+      "mauritius": {
+        "countries": [
+          "Mauritius"
+        ],
+        "eyebrow": "Travel guide",
+        "title": "My Mauritius travel guide",
+        "text": "My Mauritius travel guide as a PDF – to take along and read offline.",
+        "note": "Free, no sign-up needed. The guide is written in German.",
+        "cta": "Download PDF",
+        "ctaExternal": "Get the guide",
+        "file": "/downloads/mauritius-reisefuehrer.pdf",
+        "heroImage": "/assets/website/Mauritius/Blick auf den Le Morne bei Sonnenuntergang.avif",
+        "heroImageAlt": "Le Morne at sunset, with boats in the bay of La Gaulette in front",
+        "heroImagePosition": "center 55%",
+        "heroImagePositionMobile": "center 55%",
+        "heroZoom": 1,
+        "heroZoomMobile": 1,
+        "heroTitle": "Mauritius in 14 days",
+        "heroText": "Route, maps, addresses and a packing list for two weeks of waterfalls, a wreck dive and sunsets at Le Morne."
       }
     },
     "reisefuehrerSeite": {

@@ -45,6 +45,12 @@ export const HEROES = [
     keys: ["pages", "reisefuehrer", "rom"],
   },
   {
+    id: "reisefuehrer-mauritius",
+    label: "Reiseführer Mauritius",
+    minHeight: { mobile: "45vh", desktop: "52vh" },
+    keys: ["pages", "reisefuehrer", "mauritius"],
+  },
+  {
     id: "kontakt",
     label: "Kontakt",
     minHeight: { mobile: "45vh", desktop: "52vh" },
