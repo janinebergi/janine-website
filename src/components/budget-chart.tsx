@@ -9,6 +9,8 @@ type Item = {
 type Budget = {
   title: string;
   items: Item[];
+  // Anzahl der Reisenden, auf die sich die Beträge beziehen (Standard: 2).
+  people?: number;
   avgPerDay: {
     total: number;
     perPerson: number;
@@ -121,6 +123,21 @@ const budgetsByLang: Record<Lang, Record<string, Budget>> = {
       ],
       avgPerDay: { total: 277, perPerson: 139 },
     },
+    mauritius: {
+      title: "Kosten für 4 Personen",
+      people: 4,
+      items: [
+        { label: "Flüge", amount: 3426 },
+        { label: "Unterkünfte", amount: 1581.88 },
+        { label: "Restaurants", amount: 1266.24 },
+        { label: "Aktivitäten", amount: 750.23 },
+        { label: "Andere Ausgaben", amount: 673.12 },
+        { label: "Transport", amount: 652.74 },
+        { label: "Einkäufe", amount: 494.79 },
+        { label: "Andere", amount: 708.93, note: "Getränke, Gebühren, Wechselgebühren, Sehenswürdigkeiten, Cafés" },
+      ],
+      avgPerDay: { total: 438, perPerson: 109 },
+    },
   },
   en: {
     bali: {
@@ -227,6 +244,21 @@ const budgetsByLang: Record<Lang, Record<string, Budget>> = {
       ],
       avgPerDay: { total: 277, perPerson: 139 },
     },
+    mauritius: {
+      title: "Cost for 4 people",
+      people: 4,
+      items: [
+        { label: "Flights", amount: 3426 },
+        { label: "Accommodation", amount: 1581.88 },
+        { label: "Restaurants", amount: 1266.24 },
+        { label: "Activities", amount: 750.23 },
+        { label: "Other expenses", amount: 673.12 },
+        { label: "Transport", amount: 652.74 },
+        { label: "Groceries", amount: 494.79 },
+        { label: "Other", amount: 708.93, note: "Drinks, fees, exchange fees, sights, cafés" },
+      ],
+      avgPerDay: { total: 438, perPerson: 109 },
+    },
   },
 };
 
@@ -261,8 +293,8 @@ export function budgetToSpeechText(trip: string, lang: Lang): string {
       : `${budget.title}. Gesamt: ${total} ${unit}.`;
   const average =
     lang === "en"
-      ? `On average ${budget.avgPerDay.total} ${unit} per day for 2 people, that is ${budget.avgPerDay.perPerson} ${unit} per person.`
-      : `Durchschnittlich ${budget.avgPerDay.total} ${unit} pro Tag für 2 Personen, also ${budget.avgPerDay.perPerson} ${unit} pro Person.`;
+      ? `On average ${budget.avgPerDay.total} ${unit} per day for ${budget.people ?? 2} people, that is ${budget.avgPerDay.perPerson} ${unit} per person.`
+      : `Durchschnittlich ${budget.avgPerDay.total} ${unit} pro Tag für ${budget.people ?? 2} Personen, also ${budget.avgPerDay.perPerson} ${unit} pro Person.`;
 
   return `${intro} ${items}. ${average}`;
 }
@@ -299,7 +331,7 @@ export function BudgetChart({
         <strong className="font-semibold text-foreground">
           {euro(avgPerDay.total)}
         </strong>{" "}
-        {lang === "en" ? "for 2 people" : "für 2 Personen"} ({euro(avgPerDay.perPerson)} {t.perPerson}) · {t.excludingFlights}
+        {lang === "en" ? `for ${budget.people ?? 2} people` : `für ${budget.people ?? 2} Personen`} ({euro(avgPerDay.perPerson)} {t.perPerson}) · {t.excludingFlights}
       </p>
 
       <ul className="mt-6 flex flex-col gap-4">
