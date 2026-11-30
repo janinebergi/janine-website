@@ -8,6 +8,8 @@ import { BudgetChart } from "@/components/budget-chart";
 import { Faq, FaqItem } from "@/components/faq";
 import { Fotos } from "@/components/photo-strip";
 import { Reisefuehrer } from "@/components/guide-download";
+import { Eintrag, Thema } from "@/components/spickzettel";
+import { Spickzettel } from "@/components/spickzettel-server";
 import { slugify } from "@/lib/slugify";
 
 // Extrahiert reinen Text aus den Kind-Elementen einer Überschrift, damit
@@ -79,6 +81,9 @@ export const mdxComponents: MDXRemoteProps["components"] = {
   FaqItem,
   Fotos,
   Reisefuehrer,
+  Spickzettel,
+  Thema,
+  Eintrag,
   h2: (props) => {
     const { children } = props as { children: ReactNode };
     return (

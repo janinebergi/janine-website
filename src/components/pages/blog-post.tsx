@@ -8,6 +8,7 @@ import { mdxComponents } from "@/components/mdx-components";
 import { postRouteMaps } from "@/components/post-route-maps";
 import { BlogToc } from "@/components/blog-toc";
 import { BlogReadAloud } from "@/components/blog-read-aloud";
+import { BackToTop } from "@/components/back-to-top";
 import { Gallery } from "@/components/gallery";
 import { postToSpeechText } from "@/lib/post-text";
 import { getPostBySlug, getAllPosts, formatDate, coverStyle, tileStyle } from "@/lib/blog";
@@ -17,6 +18,8 @@ import type { Lang } from "@/lib/i18n-constants";
 import { extractHeadings } from "@/lib/toc";
 import { slugify } from "@/lib/slugify";
 import { blogPath, contactPath, countryPath, postPath, topicPath } from "@/lib/routes";
+
+const SPICKZETTEL = /<Spickzettel\b[\s\S]*?<\/Spickzettel>/;
 
 export async function BlogPostPage({
   slug,
@@ -59,6 +62,10 @@ export async function BlogPostPage({
   const speechText = postToSpeechText(post, lang, { qaTitle: t.qaTitle });
   const galleryId = slugify(t.galleryTitle);
   const faqId = slugify(t.qaTitle);
+  // Die Tipps nach Themen stehen im MDX, gehören aber nach oben direkt unter
+  // das Inhaltsverzeichnis – egal, wo der Block im Beitrag steht.
+  const spickzettel = post.content.match(SPICKZETTEL)?.[0];
+  const content = spickzettel ? post.content.replace(spickzettel, "") : post.content;
   const tocItems = [
     ...extractHeadings(post.content),
     ...(post.gallery.length > 0 ? [{ id: galleryId, text: t.galleryTitle }] : []),
@@ -67,6 +74,7 @@ export async function BlogPostPage({
 
   return (
     <article className="py-16 sm:py-20">
+      <BackToTop label={t.backToTop} />
       <Container className="max-w-3xl">
         <Link
           href={blogPath(lang)}
@@ -147,7 +155,9 @@ export async function BlogPostPage({
         </div>
 
         {RouteMap && (
-          <section className="mt-10">
+          // Unten ohne Außenabstand der Karte: Route, Inhalt und Tipps stehen
+          // als Gruppe mit gleichen Abständen untereinander.
+          <section className="mt-10 [&>*:last-child]:!mb-0">
             <h2 className="text-2xl font-semibold leading-tight">
               {t.routeTitle}
             </h2>
@@ -155,11 +165,21 @@ export async function BlogPostPage({
           </section>
         )}
 
-        <BlogToc items={tocItems} label={t.tocLabel} />
+        <BlogToc
+          items={tocItems}
+          label={t.tocLabel}
+          className={post.id in postRouteMaps ? "mt-4" : "mt-10"}
+        />
+
+        {spickzettel && (
+          <div className="mt-4 [&>*]:!my-0">
+            <MDXRemote source={spickzettel} components={mdxComponents} />
+          </div>
+        )}
 
         <div className="prose prose-invert mt-12 max-w-none prose-headings:font-semibold prose-headings:tracking-tight prose-a:text-accent-hover prose-a:no-underline hover:prose-a:underline prose-strong:text-foreground prose-blockquote:border-l-accent prose-blockquote:text-foreground/90 prose-img:rounded-2xl">
           <MDXRemote
-            source={post.content}
+            source={content}
             components={mdxComponents}
             // next-mdx-remote wirft standardmäßig alle JavaScript-Ausdrücke aus
             // dem MDX – damit käme die Bildliste der Bildstreifen

@@ -21,6 +21,8 @@ export function postToSpeechText(
   });
   // <FaqItem q="Frage"> → Frage als eigener Satz behalten
   text = text.replace(/<FaqItem\s+q=["']([^"']*)["'][^>]*>/g, "\n$1.\n");
+  // <Spickzettel> wiederholt nur, was im Text schon erzählt wird → ganz raus
+  text = text.replace(/<Spickzettel\b[\s\S]*?<\/Spickzettel>/g, "");
   // Übrige JSX-Komponenten (Karten, <Faq> …) komplett entfernen
   text = text.replace(/<\/?[A-Za-z][^>]*>/g, "");
 

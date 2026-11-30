@@ -5,12 +5,20 @@ export type TocItem = {
   text: string;
 };
 
-export function BlogToc({ items, label }: { items: TocItem[]; label: string }) {
+export function BlogToc({
+  items,
+  label,
+  className = "mt-10",
+}: {
+  items: TocItem[];
+  label: string;
+  className?: string;
+}) {
   if (items.length < 2) return null;
 
   return (
     <details
-      className="group mt-10 rounded-2xl border border-border bg-surface/60 px-6 py-5"
+      className={`group ${className} rounded-2xl border border-border bg-surface/60 px-6 py-5`}
       aria-label={label}
     >
       <summary className="flex cursor-pointer list-none items-center justify-between gap-2 text-xs font-semibold uppercase tracking-wide text-muted marker:content-['']">
