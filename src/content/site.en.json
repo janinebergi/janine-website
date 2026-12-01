@@ -4,7 +4,7 @@
     "fullName": "Janine Bergmann",
     "role": "Travel blogger",
     "tagline": "Always looking for the next adventure.",
-    "description": "Janine Bergmann's travel blog: honest travel stories from 17 countries, from a surf camp in Portugal and a road trip through Florida to a diving licence in the Red Sea.",
+    "description": "Janine Bergmann's travel blog: honest travel stories from 18 countries, from a surf camp in Portugal and a road trip through Florida to a diving licence in the Red Sea.",
     "email": "bergmann.janine@gmx.net",
     "url": "https://www.janineunterwegs.de",
     "heroImage": "/assets/website/allgemein/ChatGPT Image 18. Mai 2026, 15_42_00.avif",
@@ -40,7 +40,7 @@
   ],
   "stats": [
     {
-      "value": "17",
+      "value": "18",
       "label": "Countries travelled"
     },
     {
@@ -51,7 +51,7 @@
   "pages": {
     "home": {
       "metaTitle": "Janine Bergmann's Travel Blog: Diving, Surfing, Road Trips",
-      "metaDescription": "Honest travel stories from 17 countries: from a surf camp in Portugal and a road trip through Florida to a diving licence in the Red Sea.",
+      "metaDescription": "Honest travel stories from 18 countries: from a surf camp in Portugal and a road trip through Florida to a diving licence in the Red Sea.",
       "heroHeadingPre": "Stories that spark ",
       "heroHeadingHighlight": "wanderlust",
       "heroHeadingPost": ".",
@@ -100,6 +100,17 @@
           "role": "Reader",
           "postSlug": "",
           "linkLabel": "Read the blog"
+        },
+        {
+          "quote": [
+            "Hey you, first of all thanks again for the lovely afternoon! Last night I actually went straight to reading the Sri Lanka blog and had a look at a few other trips too.",
+            "The PDFs are really amazing too and look like so much work and attention to detail! Now I'm even more excited about our Sri Lanka trip.",
+            "I find it really lovely to read and super inspiring!"
+          ],
+          "author": "Josephine",
+          "role": "Reader",
+          "postSlug": "sri-lanka-road-trip",
+          "linkLabel": "Read the Sri Lanka post"
         }
       ],
       "ctaTitle": "Fancy more travel stories?",

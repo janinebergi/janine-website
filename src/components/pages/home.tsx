@@ -144,7 +144,7 @@ export async function HomePage({ lang }: { lang: Lang }) {
               {t.testimonials.map((testimonial) => (
                 <figure
                   key={testimonial.author}
-                  className="relative overflow-hidden rounded-2xl border border-border bg-surface/60 p-8 sm:p-12"
+                  className="relative overflow-hidden rounded-2xl border border-border bg-surface/60 p-8 sm:p-12 lg:last:odd:col-span-2"
                 >
                   <Quote
                     aria-hidden

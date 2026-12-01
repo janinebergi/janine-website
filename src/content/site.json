@@ -4,7 +4,7 @@
     "fullName": "Janine Bergmann",
     "role": "Reisebloggerin",
     "tagline": "Immer auf der Suche nach dem nächsten Abenteuer.",
-    "description": "Der Reiseblog von Janine Bergmann: ehrliche Reiseberichte aus 17 Ländern, vom Surfcamp in Portugal über den Roadtrip durch Florida bis zum Tauchschein im Roten Meer.",
+    "description": "Der Reiseblog von Janine Bergmann: ehrliche Reiseberichte aus 18 Ländern, vom Surfcamp in Portugal über den Roadtrip durch Florida bis zum Tauchschein im Roten Meer.",
     "email": "bergmann.janine@gmx.net",
     "url": "https://www.janineunterwegs.de",
     "heroImage": "/assets/website/allgemein/ChatGPT Image 18. Mai 2026, 15_42_00.avif",
@@ -40,7 +40,7 @@
   ],
   "stats": [
     {
-      "value": "17",
+      "value": "18",
       "label": "Länder bereist"
     },
     {
@@ -51,7 +51,7 @@
   "pages": {
     "home": {
       "metaTitle": "Reiseblog von Janine Bergmann: Tauchen, Surfen, Roadtrips",
-      "metaDescription": "Ehrliche Reiseberichte aus 17 Ländern: vom Surfcamp in Portugal über den Roadtrip durch Florida bis zum Tauchschein im Roten Meer.",
+      "metaDescription": "Ehrliche Reiseberichte aus 18 Ländern: vom Surfcamp in Portugal über den Roadtrip durch Florida bis zum Tauchschein im Roten Meer.",
       "heroHeadingPre": "Geschichten, die ",
       "heroHeadingHighlight": "Fernweh",
       "heroHeadingPost": " wecken.",
@@ -100,6 +100,17 @@
           "role": "Leser",
           "postSlug": "",
           "linkLabel": "Zum Blog"
+        },
+        {
+          "quote": [
+            "Hey du, erstmal noch mal vielen lieben Dank für den schönen Nachmittag! Ich habe mir gestern Abend tatsächlich direkt den Sri-Lanka-Blog durchgelesen und auch noch ein paar andere Reisen angeschaut.",
+            "Die PDFs sind ja auch wirklich mega und sehen nach so viel Arbeit und Liebe zum Detail aus! Freu mich jetzt noch mehr auf unsere Sri-Lanka-Reise.",
+            "Ich finde es richtig schön zu lesen und super inspirierend!"
+          ],
+          "author": "Josephine",
+          "role": "Leserin",
+          "postSlug": "sri-lanka-rundreise",
+          "linkLabel": "Zum Sri-Lanka-Beitrag"
         }
       ],
       "ctaTitle": "Lust auf mehr Reisegeschichten?",

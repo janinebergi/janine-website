@@ -55,7 +55,7 @@ der „Über mich"-Biografie abgeleitet.
 |---|---|
 | `site.role` | Reisebloggerin |
 | `site.tagline` | Berichte aus erster Hand. |
-| `site.description` | Der Reiseblog von Janine Bergmann: ehrliche Reiseberichte aus 17 Ländern, vom Surfcamp in Portugal über den Roadtrip durch Florida bis zum Tauchschein im Roten Meer. |
+| `site.description` | Der Reiseblog von Janine Bergmann: ehrliche Reiseberichte aus 18 Ländern, vom Surfcamp in Portugal über den Roadtrip durch Florida bis zum Tauchschein im Roten Meer. |
 | `stats[1].label` | Jahre im Tourismus (unverändert — die Zahl 8 deckt sich mit der Timeline ab 2018; das Kalender-Icon bleibt dadurch erhalten) |
 
 ### Startseite — `pages.home`
@@ -75,7 +75,7 @@ der „Über mich"-Biografie abgeleitet.
 | Key | Text (DE) |
 |---|---|
 | `pages.header.cta` | Kontakt |
-| `pages.footer.tagline` | Erfahrungen aus 17 Ländern, vom Surfcamp bis zum Tauchgang. |
+| `pages.footer.tagline` | Erfahrungen aus 18 Ländern, vom Surfcamp bis zum Tauchgang. |
 
 ### Blog — `pages.blog` · `pages.blogPost`
 
