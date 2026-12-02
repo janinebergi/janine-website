@@ -4,10 +4,15 @@ import { Children, isValidElement, useState, type ReactElement, type ReactNode }
 import {
   BedDouble,
   Compass,
+  Gem,
   Info,
+  Landmark,
   Lightbulb,
+  TreePalm,
   UtensilsCrossed,
+  WandSparkles,
   Waves,
+  Wine,
   type LucideIcon,
 } from "lucide-react";
 import { slugify } from "@/lib/slugify";
@@ -39,6 +44,12 @@ const ICONS: Record<string, LucideIcon> = {
   ausflug: Compass,
   tauchen: Waves,
   praktisch: Info,
+  stadt: Landmark,
+  drehort: WandSparkles,
+  geheimtipp: Gem,
+  bar: Wine,
+  strand: TreePalm,
+  surfen: Waves,
 };
 
 const LABELS = {
